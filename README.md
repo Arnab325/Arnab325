@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Arnab Mondal
-**A aspiring Data Scientist || DevOps Engineer || Kafka Admin from India**
+**A aspiring Data Scientist || ML Engineer || Tech Enthusiast**
 
 Email Me 👉 ✉️ **mondalarnab327@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
