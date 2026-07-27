@@ -3,8 +3,8 @@
 
 Email Me 👉 ✉️ **mondalarnab327@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** License Plate Detection
-- 🌱 **I’m currently learning:** NLP and Ocr
+- 🔭 **I’m currently working on:** Hyperlocal Climate Detectioh
+- 🌱 **I’m currently learning:** FastApi
 - 👯 **I’m looking to collaborate on:** License Plate Detection
 - 🤔 **I’m looking for help with:** OCR
 - 💬 **Ask me about:** Collaboration, Tech Support
